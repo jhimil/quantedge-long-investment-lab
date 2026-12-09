@@ -1,0 +1,39 @@
+{
+  "project": "QuantEdge historical extension",
+  "version": "v1",
+  "mode": "FULL",
+  "source_snapshot": "2026-12-09",
+  "created_at_utc": "2026-12-09T21:06:44.193030+00:00",
+  "input_zip": "QuantEdge_2026-12-09_v2_full.zip",
+  "input_sha256": "e953667512d33ae769e7287b70be67d88fd845d37cb1dfc66acb97b820396372",
+  "requested_tickers": 1000,
+  "annual_rows": 9493,
+  "panel_rows": 6338,
+  "formation_years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "minimum_market_cap": 300000000,
+  "max_share_age_days": 150,
+  "max_statement_age_days": 550,
+  "source": "SEC original USD 10-K facts, SEC preformation cover-page shares, Yahoo split-only Close and Phase 1 adjusted close returns",
+  "limitations": [
+    "current survivor universe and sector labels",
+    "formation close used for valuation and execution; classroom approximation",
+    "ticker/CIK mappings may change",
+    "US GAAP 10-K only; foreign 20-F excluded",
+    "operating income as EBIT proxy",
+    "strict debt and finance lease coverage; missing not zero",
+    "cover shares estimated at formation; multiple mapped classes excluded, undetected classes possible",
+    "corporate actions and anomalies need review; no future-return-based selection",
+    "no historical short interest or full SNOA in this panel",
+    "no five/ten year claim unless enough usable windows",
+    "not investment advice"
+  ]
+}

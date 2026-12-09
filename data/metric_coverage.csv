@@ -1,0 +1,14 @@
+,available,total,coverage_pct
+GPA,972,1000,97.2
+STA,990,1000,99.0
+SNOA_proxy,887,1000,88.7
+F_SCORE,719,1000,71.9
+Altman_Z_original,940,1000,94.0
+BM,997,1000,99.7
+enterprise_yield,887,1000,88.7
+fcf_yield,860,1000,86.0
+earnings_yield,996,1000,99.6
+gross_profit_yield,867,1000,86.7
+normalized_enterprise_yield,880,1000,88.0
+share_count_change,996,1000,99.6
+short_interest_pct,999,1000,99.9
